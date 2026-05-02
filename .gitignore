@@ -1,0 +1,45 @@
+# Environment / secrets
+.env
+.env.local
+*.key
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+.eggs/
+.pytest_cache/
+.ipynb_checkpoints/
+.coverage
+htmlcov/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual envs
+venv/
+.venv/
+env/
+ENV/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
+
+# Data — keep raw/ and processed/ tracked, but ignore large downloads
+data/cache/
+data/downloads/
+*.parquet
+
+# Streamlit
+.streamlit/secrets.toml
+
+# Logs
+*.log

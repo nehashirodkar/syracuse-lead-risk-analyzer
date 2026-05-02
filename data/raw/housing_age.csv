@@ -1,0 +1,21 @@
+neighborhood_id,neighborhood,total_housing_units,pre_1978_units,pre_1978_pct,median_year_built
+1,Near Westside,1712,1513,0.884,1912
+2,Park Ave,2051,1987,0.969,1912
+3,Hawley-Green,750,685,0.914,1919
+4,Northside,4053,3700,0.913,1916
+5,Southside,4917,4621,0.94,1925
+6,Westcott,2996,2807,0.937,1922
+7,Strathmore,2353,1548,0.658,1937
+8,Tipperary Hill,2013,1676,0.833,1947
+9,Eastwood,5045,3919,0.777,1951
+10,Salt Springs,1489,942,0.633,1951
+11,Lincoln Hill,992,687,0.693,1933
+12,Washington Square,750,622,0.83,1943
+13,Near Eastside,1300,899,0.692,1945
+14,Court-Woodlawn,2085,1715,0.823,1945
+15,Sedgwick,2232,734,0.329,1962
+16,Meadowbrook,1658,683,0.412,1978
+17,Outer Comstock,1504,780,0.519,1967
+18,North Valley,2104,1155,0.549,1959
+19,University Hill,2335,646,0.277,1956
+20,Valley,2647,783,0.296,1960

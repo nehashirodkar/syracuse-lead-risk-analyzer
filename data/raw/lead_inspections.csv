@@ -1,0 +1,943 @@
+inspection_id,neighborhood_id,neighborhood,inspection_date,property_year_built,hazard_found,hazard_severity
+1,1,Near Westside,2019-09-28,1944,Y,moderate
+2,1,Near Westside,2024-05-25,1909,N,
+3,1,Near Westside,2021-12-24,1932,N,
+4,1,Near Westside,2024-02-28,1991,N,
+5,1,Near Westside,2020-06-25,1976,N,
+6,1,Near Westside,2019-08-01,1962,N,
+7,1,Near Westside,2019-04-19,1999,N,
+8,1,Near Westside,2020-09-25,1957,N,
+9,1,Near Westside,2023-09-28,1955,N,
+10,1,Near Westside,2024-12-07,1922,N,
+11,1,Near Westside,2019-09-15,1978,N,
+12,1,Near Westside,2019-04-01,1903,Y,minor
+13,1,Near Westside,2020-02-17,1902,Y,severe
+14,1,Near Westside,2022-10-19,1957,Y,severe
+15,1,Near Westside,2022-02-22,1955,N,
+16,1,Near Westside,2019-11-04,1947,Y,moderate
+17,1,Near Westside,2023-04-07,1938,N,
+18,1,Near Westside,2023-02-15,1949,Y,severe
+19,1,Near Westside,2020-01-03,1978,N,
+20,1,Near Westside,2019-03-13,1957,Y,severe
+21,1,Near Westside,2022-08-10,1996,N,
+22,1,Near Westside,2020-04-10,1966,N,
+23,1,Near Westside,2019-06-02,2014,N,
+24,1,Near Westside,2019-01-17,1959,N,
+25,1,Near Westside,2020-11-28,1984,N,
+26,1,Near Westside,2023-07-22,1967,Y,moderate
+27,1,Near Westside,2020-12-11,1935,N,
+28,1,Near Westside,2019-06-25,1911,N,
+29,1,Near Westside,2020-02-18,1974,N,
+30,1,Near Westside,2021-04-12,1911,N,
+31,1,Near Westside,2019-11-17,1964,N,
+32,1,Near Westside,2019-03-09,1965,Y,severe
+33,1,Near Westside,2020-05-20,2015,N,
+34,1,Near Westside,2021-09-16,1921,N,
+35,1,Near Westside,2021-07-27,1983,N,
+36,1,Near Westside,2024-05-06,1937,N,
+37,1,Near Westside,2023-12-05,1949,N,
+38,1,Near Westside,2021-03-02,1942,N,
+39,1,Near Westside,2019-04-22,1900,N,
+40,1,Near Westside,2020-10-24,1966,N,
+41,1,Near Westside,2019-03-14,1995,N,
+42,1,Near Westside,2024-11-28,1937,N,
+43,1,Near Westside,2022-12-04,1997,N,
+44,1,Near Westside,2021-08-12,2010,N,
+45,1,Near Westside,2022-11-07,1994,N,
+46,1,Near Westside,2022-11-17,1903,N,
+47,1,Near Westside,2023-05-06,1963,Y,severe
+48,1,Near Westside,2021-06-24,1996,Y,moderate
+49,1,Near Westside,2022-01-23,1960,Y,minor
+50,1,Near Westside,2020-12-22,1963,N,
+51,1,Near Westside,2024-10-11,1903,N,
+52,1,Near Westside,2021-11-14,1999,N,
+53,1,Near Westside,2024-11-13,1932,N,
+54,1,Near Westside,2019-09-27,1917,N,
+55,1,Near Westside,2022-08-15,1921,Y,moderate
+56,1,Near Westside,2019-03-22,1960,Y,moderate
+57,1,Near Westside,2020-06-03,1979,N,
+58,1,Near Westside,2022-01-08,1923,N,
+59,1,Near Westside,2022-12-23,1904,Y,moderate
+60,1,Near Westside,2022-02-25,1926,Y,severe
+61,1,Near Westside,2020-02-15,1961,N,
+62,1,Near Westside,2022-10-11,2013,N,
+63,1,Near Westside,2022-03-24,1959,Y,minor
+64,1,Near Westside,2024-09-16,1926,N,
+65,1,Near Westside,2019-06-18,1951,Y,minor
+66,1,Near Westside,2022-04-03,1924,N,
+67,1,Near Westside,2023-07-13,1964,N,
+68,1,Near Westside,2022-10-13,1981,N,
+69,1,Near Westside,2024-07-18,1940,Y,severe
+70,1,Near Westside,2022-05-14,1972,N,
+71,1,Near Westside,2022-12-06,1938,N,
+72,1,Near Westside,2019-10-22,2014,Y,minor
+73,1,Near Westside,2020-07-11,1949,Y,minor
+74,1,Near Westside,2019-07-09,1938,N,
+75,1,Near Westside,2024-02-25,1964,Y,minor
+76,1,Near Westside,2020-01-20,1898,N,
+77,1,Near Westside,2024-04-15,1955,N,
+78,1,Near Westside,2020-02-25,1942,Y,moderate
+79,1,Near Westside,2024-05-19,1986,N,
+80,1,Near Westside,2019-12-07,2004,N,
+81,1,Near Westside,2019-11-20,1975,Y,minor
+82,1,Near Westside,2021-07-22,1982,N,
+83,1,Near Westside,2021-02-14,1977,Y,moderate
+84,1,Near Westside,2024-12-17,1953,N,
+85,1,Near Westside,2021-12-19,1963,N,
+86,1,Near Westside,2022-08-08,1926,N,
+87,1,Near Westside,2021-08-07,1943,Y,minor
+88,1,Near Westside,2021-10-23,2001,N,
+89,1,Near Westside,2022-12-14,1961,N,
+90,1,Near Westside,2019-08-15,1925,N,
+91,1,Near Westside,2021-11-19,1923,N,
+92,1,Near Westside,2022-06-23,1962,Y,moderate
+93,1,Near Westside,2024-12-18,1927,Y,minor
+94,1,Near Westside,2023-10-25,1922,N,
+95,2,Park Ave,2021-06-06,1907,N,
+96,2,Park Ave,2020-05-23,1963,Y,minor
+97,2,Park Ave,2021-08-15,1957,Y,minor
+98,2,Park Ave,2022-02-13,1901,Y,minor
+99,2,Park Ave,2019-10-10,1975,N,
+100,2,Park Ave,2023-07-20,1987,N,
+101,2,Park Ave,2022-07-15,1994,N,
+102,2,Park Ave,2023-10-02,1970,N,
+103,2,Park Ave,2020-04-21,1986,N,
+104,2,Park Ave,2022-01-14,1905,Y,minor
+105,2,Park Ave,2022-12-28,1955,Y,moderate
+106,2,Park Ave,2024-11-19,1924,N,
+107,2,Park Ave,2024-09-08,1992,N,
+108,2,Park Ave,2021-03-26,1929,N,
+109,2,Park Ave,2021-08-23,1967,N,
+110,2,Park Ave,2019-02-20,1929,N,
+111,2,Park Ave,2020-01-03,2000,N,
+112,2,Park Ave,2021-11-27,1981,N,
+113,2,Park Ave,2023-05-06,1917,N,
+114,2,Park Ave,2021-07-11,1957,N,
+115,2,Park Ave,2023-07-27,1915,Y,minor
+116,2,Park Ave,2023-07-28,1906,Y,severe
+117,2,Park Ave,2022-09-15,1980,N,
+118,2,Park Ave,2021-01-07,1961,Y,moderate
+119,2,Park Ave,2020-11-20,1931,Y,minor
+120,2,Park Ave,2019-02-08,1934,N,
+121,2,Park Ave,2023-12-10,1910,N,
+122,2,Park Ave,2023-04-15,1948,N,
+123,2,Park Ave,2019-03-28,1919,N,
+124,2,Park Ave,2024-01-10,1948,Y,minor
+125,2,Park Ave,2023-03-15,1970,N,
+126,2,Park Ave,2020-08-11,1937,N,
+127,2,Park Ave,2022-04-28,1995,N,
+128,2,Park Ave,2024-07-22,1955,N,
+129,2,Park Ave,2023-03-17,2011,N,
+130,2,Park Ave,2019-09-15,1907,N,
+131,2,Park Ave,2021-02-16,1947,N,
+132,2,Park Ave,2023-11-28,1945,N,
+133,2,Park Ave,2023-08-28,1935,N,
+134,2,Park Ave,2019-04-24,1903,Y,minor
+135,2,Park Ave,2020-02-15,1907,N,
+136,2,Park Ave,2020-06-14,1898,Y,minor
+137,2,Park Ave,2019-03-06,1947,N,
+138,2,Park Ave,2020-10-05,1943,N,
+139,2,Park Ave,2024-08-10,1927,Y,severe
+140,2,Park Ave,2024-10-10,1904,N,
+141,2,Park Ave,2022-05-07,1996,N,
+142,2,Park Ave,2023-10-12,1986,N,
+143,2,Park Ave,2024-01-19,1932,Y,minor
+144,2,Park Ave,2020-05-25,1901,N,
+145,2,Park Ave,2024-12-25,1940,Y,minor
+146,2,Park Ave,2021-11-02,1912,N,
+147,2,Park Ave,2019-12-05,1982,N,
+148,2,Park Ave,2020-03-07,2000,N,
+149,2,Park Ave,2020-05-27,2003,N,
+150,2,Park Ave,2019-06-26,1956,N,
+151,2,Park Ave,2022-12-22,1904,Y,severe
+152,2,Park Ave,2021-07-01,2015,N,
+153,2,Park Ave,2024-07-27,1953,Y,minor
+154,2,Park Ave,2023-08-01,1986,N,
+155,2,Park Ave,2024-10-08,2015,N,
+156,2,Park Ave,2020-07-04,1954,N,
+157,2,Park Ave,2022-09-05,1899,Y,minor
+158,2,Park Ave,2019-07-21,1964,Y,minor
+159,2,Park Ave,2024-05-02,2006,N,
+160,2,Park Ave,2024-06-04,1951,N,
+161,2,Park Ave,2022-02-28,1977,Y,minor
+162,2,Park Ave,2021-01-02,1922,N,
+163,2,Park Ave,2023-09-07,1911,N,
+164,2,Park Ave,2020-01-09,1924,Y,severe
+165,2,Park Ave,2024-03-04,2014,N,
+166,2,Park Ave,2021-04-19,1988,Y,moderate
+167,2,Park Ave,2022-12-03,1928,Y,moderate
+168,2,Park Ave,2023-09-08,1941,N,
+169,2,Park Ave,2019-08-21,1979,N,
+170,2,Park Ave,2024-02-16,1956,N,
+171,2,Park Ave,2020-06-20,1984,N,
+172,2,Park Ave,2022-12-11,1930,N,
+173,2,Park Ave,2022-09-20,2013,N,
+174,2,Park Ave,2020-09-24,1909,N,
+175,2,Park Ave,2021-12-04,1924,Y,minor
+176,2,Park Ave,2019-08-03,1927,N,
+177,2,Park Ave,2021-12-24,1985,N,
+178,2,Park Ave,2021-09-18,2015,N,
+179,2,Park Ave,2021-12-02,1947,Y,moderate
+180,2,Park Ave,2019-08-08,1940,Y,minor
+181,2,Park Ave,2023-07-28,1966,Y,moderate
+182,2,Park Ave,2019-12-09,2015,Y,severe
+183,2,Park Ave,2020-03-28,1934,N,
+184,2,Park Ave,2023-02-24,1946,Y,severe
+185,2,Park Ave,2021-05-24,1948,N,
+186,2,Park Ave,2023-03-06,1967,N,
+187,2,Park Ave,2021-08-14,1905,Y,moderate
+188,2,Park Ave,2022-11-19,1960,Y,minor
+189,2,Park Ave,2021-01-07,1934,Y,moderate
+190,2,Park Ave,2019-05-11,1988,N,
+191,2,Park Ave,2024-09-18,1950,Y,moderate
+192,2,Park Ave,2022-12-02,1984,N,
+193,2,Park Ave,2024-10-13,1904,N,
+194,2,Park Ave,2024-10-15,1932,Y,minor
+195,2,Park Ave,2022-02-08,1985,N,
+196,2,Park Ave,2020-04-11,1962,Y,moderate
+197,2,Park Ave,2024-06-12,1976,Y,severe
+198,2,Park Ave,2020-03-09,1989,N,
+199,2,Park Ave,2024-03-25,1914,N,
+200,2,Park Ave,2024-10-21,1967,N,
+201,2,Park Ave,2020-11-11,2000,N,
+202,2,Park Ave,2019-05-19,1955,N,
+203,2,Park Ave,2024-05-03,1904,Y,minor
+204,2,Park Ave,2022-09-13,1985,N,
+205,2,Park Ave,2022-06-20,1900,Y,moderate
+206,2,Park Ave,2023-12-03,1902,Y,moderate
+207,2,Park Ave,2020-09-20,1900,Y,minor
+208,2,Park Ave,2024-01-26,1931,Y,moderate
+209,2,Park Ave,2024-05-24,1903,Y,minor
+210,2,Park Ave,2020-10-22,1989,N,
+211,3,Hawley-Green,2023-07-05,1978,N,
+212,3,Hawley-Green,2024-03-22,1905,Y,moderate
+213,3,Hawley-Green,2023-11-14,2013,N,
+214,3,Hawley-Green,2020-08-07,1941,Y,minor
+215,3,Hawley-Green,2023-02-17,1989,N,
+216,3,Hawley-Green,2023-10-05,2013,Y,minor
+217,3,Hawley-Green,2022-03-24,1915,Y,moderate
+218,3,Hawley-Green,2021-08-20,1941,N,
+219,3,Hawley-Green,2020-08-27,1952,Y,severe
+220,3,Hawley-Green,2022-05-25,1968,N,
+221,3,Hawley-Green,2021-10-05,1948,N,
+222,3,Hawley-Green,2023-02-23,1956,N,
+223,3,Hawley-Green,2022-03-09,1998,N,
+224,3,Hawley-Green,2022-02-08,1989,N,
+225,3,Hawley-Green,2021-07-17,1981,N,
+226,3,Hawley-Green,2024-02-27,1905,N,
+227,3,Hawley-Green,2020-12-27,1913,Y,moderate
+228,3,Hawley-Green,2021-02-01,1955,N,
+229,3,Hawley-Green,2019-09-14,1914,N,
+230,3,Hawley-Green,2019-10-15,1925,Y,minor
+231,3,Hawley-Green,2020-09-19,1958,N,
+232,3,Hawley-Green,2024-07-06,1932,Y,minor
+233,3,Hawley-Green,2023-09-18,1962,N,
+234,3,Hawley-Green,2022-07-28,2012,N,
+235,3,Hawley-Green,2019-01-12,1944,N,
+236,3,Hawley-Green,2021-10-24,1979,N,
+237,3,Hawley-Green,2024-03-27,1940,N,
+238,3,Hawley-Green,2022-02-23,1956,N,
+239,3,Hawley-Green,2022-05-17,1920,Y,minor
+240,3,Hawley-Green,2024-01-25,2014,N,
+241,3,Hawley-Green,2021-11-11,1940,N,
+242,3,Hawley-Green,2021-08-13,1942,N,
+243,3,Hawley-Green,2023-06-26,2011,N,
+244,3,Hawley-Green,2020-10-27,1905,N,
+245,3,Hawley-Green,2024-08-20,1936,Y,minor
+246,3,Hawley-Green,2022-06-20,1951,N,
+247,3,Hawley-Green,2020-12-22,1902,Y,minor
+248,3,Hawley-Green,2022-11-26,1989,N,
+249,3,Hawley-Green,2023-10-02,1903,Y,minor
+250,3,Hawley-Green,2020-02-19,1952,N,
+251,3,Hawley-Green,2020-01-24,1945,Y,severe
+252,3,Hawley-Green,2022-05-23,1944,N,
+253,3,Hawley-Green,2019-02-05,1973,Y,moderate
+254,3,Hawley-Green,2021-06-22,1951,N,
+255,3,Hawley-Green,2024-03-23,1965,N,
+256,3,Hawley-Green,2019-09-08,1991,N,
+257,3,Hawley-Green,2021-08-01,1988,N,
+258,3,Hawley-Green,2021-02-03,1942,Y,minor
+259,3,Hawley-Green,2020-10-03,1956,N,
+260,3,Hawley-Green,2021-11-17,1984,N,
+261,3,Hawley-Green,2023-03-14,1965,N,
+262,3,Hawley-Green,2021-09-05,1983,N,
+263,3,Hawley-Green,2019-09-10,1936,N,
+264,3,Hawley-Green,2023-11-10,1976,N,
+265,3,Hawley-Green,2020-10-05,1959,N,
+266,3,Hawley-Green,2019-01-03,1972,Y,minor
+267,3,Hawley-Green,2023-10-14,1996,N,
+268,3,Hawley-Green,2022-11-10,1958,N,
+269,3,Hawley-Green,2022-08-14,1946,Y,minor
+270,3,Hawley-Green,2024-12-11,1938,N,
+271,3,Hawley-Green,2021-03-25,2002,N,
+272,3,Hawley-Green,2019-04-05,1908,Y,minor
+273,3,Hawley-Green,2021-03-27,1944,N,
+274,3,Hawley-Green,2023-03-16,2000,N,
+275,3,Hawley-Green,2022-07-17,1934,N,
+276,3,Hawley-Green,2021-01-02,1993,N,
+277,3,Hawley-Green,2019-05-18,1978,N,
+278,3,Hawley-Green,2021-05-24,2007,N,
+279,3,Hawley-Green,2021-06-18,1941,Y,moderate
+280,3,Hawley-Green,2023-10-22,1959,N,
+281,3,Hawley-Green,2020-06-25,1907,Y,minor
+282,3,Hawley-Green,2024-01-05,1960,N,
+283,3,Hawley-Green,2021-09-05,1955,N,
+284,3,Hawley-Green,2021-10-24,2000,N,
+285,3,Hawley-Green,2021-12-19,1959,N,
+286,3,Hawley-Green,2024-10-10,1897,Y,severe
+287,3,Hawley-Green,2023-05-21,1981,N,
+288,3,Hawley-Green,2023-11-24,1901,N,
+289,3,Hawley-Green,2020-12-04,1943,Y,minor
+290,3,Hawley-Green,2023-04-14,1935,N,
+291,3,Hawley-Green,2020-01-23,1955,N,
+292,3,Hawley-Green,2022-06-06,1966,Y,moderate
+293,3,Hawley-Green,2024-11-25,2001,N,
+294,3,Hawley-Green,2023-04-09,1928,N,
+295,4,Northside,2022-12-23,1933,N,
+296,4,Northside,2021-12-09,1939,N,
+297,4,Northside,2019-03-10,1964,Y,moderate
+298,4,Northside,2020-08-07,1905,Y,minor
+299,4,Northside,2020-12-09,1997,N,
+300,4,Northside,2020-04-21,1970,Y,severe
+301,4,Northside,2023-03-01,1947,Y,moderate
+302,4,Northside,2024-08-16,1990,N,
+303,4,Northside,2023-02-21,1931,Y,severe
+304,4,Northside,2022-03-02,1899,N,
+305,4,Northside,2019-05-02,1991,N,
+306,4,Northside,2023-11-18,1972,Y,minor
+307,4,Northside,2019-04-26,1912,N,
+308,4,Northside,2021-01-24,1953,N,
+309,4,Northside,2022-11-13,1992,N,
+310,4,Northside,2021-03-16,1906,N,
+311,4,Northside,2021-04-15,1980,N,
+312,4,Northside,2021-10-01,1999,N,
+313,4,Northside,2023-07-22,1925,Y,minor
+314,4,Northside,2021-11-10,1999,N,
+315,4,Northside,2023-08-24,1923,N,
+316,4,Northside,2020-11-27,1965,N,
+317,4,Northside,2024-08-17,1971,N,
+318,4,Northside,2023-04-19,1967,Y,severe
+319,4,Northside,2024-11-07,1936,N,
+320,4,Northside,2020-01-15,1906,N,
+321,4,Northside,2021-11-26,1953,N,
+322,4,Northside,2022-02-02,1945,Y,minor
+323,4,Northside,2019-02-16,1903,N,
+324,4,Northside,2022-12-21,1918,N,
+325,4,Northside,2024-02-22,1943,Y,minor
+326,4,Northside,2020-06-04,1988,N,
+327,4,Northside,2019-12-08,2005,N,
+328,4,Northside,2020-07-27,1933,Y,minor
+329,4,Northside,2024-02-02,1939,Y,severe
+330,4,Northside,2024-08-20,1897,Y,moderate
+331,4,Northside,2019-09-07,1901,Y,minor
+332,4,Northside,2024-10-20,1932,Y,moderate
+333,4,Northside,2023-03-22,1995,N,
+334,4,Northside,2024-12-06,1933,Y,moderate
+335,4,Northside,2023-11-13,1966,Y,severe
+336,4,Northside,2023-03-25,1948,N,
+337,4,Northside,2022-01-18,1923,Y,moderate
+338,4,Northside,2021-07-08,2015,N,
+339,4,Northside,2020-09-24,1977,Y,minor
+340,4,Northside,2023-02-07,1943,N,
+341,4,Northside,2020-05-01,1966,Y,severe
+342,4,Northside,2024-08-08,1987,N,
+343,4,Northside,2021-06-25,1921,N,
+344,4,Northside,2022-06-17,1963,N,
+345,4,Northside,2021-04-12,1955,N,
+346,4,Northside,2023-01-09,1967,N,
+347,4,Northside,2020-04-11,2006,N,
+348,4,Northside,2021-11-11,1926,N,
+349,4,Northside,2020-08-15,1957,N,
+350,4,Northside,2019-09-21,1940,Y,moderate
+351,4,Northside,2020-01-14,1904,N,
+352,4,Northside,2020-03-01,1994,N,
+353,4,Northside,2022-08-22,1942,Y,severe
+354,4,Northside,2021-09-24,1963,N,
+355,4,Northside,2019-03-04,1931,Y,moderate
+356,4,Northside,2022-05-26,1925,Y,moderate
+357,4,Northside,2021-12-08,1946,N,
+358,4,Northside,2022-01-03,1905,N,
+359,4,Northside,2019-12-06,1965,N,
+360,4,Northside,2019-02-17,1950,N,
+361,4,Northside,2021-02-22,1967,N,
+362,4,Northside,2020-06-01,1982,N,
+363,4,Northside,2023-10-08,1945,N,
+364,4,Northside,2022-09-11,2004,N,
+365,4,Northside,2024-02-17,1912,N,
+366,4,Northside,2019-04-27,1983,N,
+367,4,Northside,2024-06-01,1973,N,
+368,4,Northside,2020-07-14,1952,N,
+369,4,Northside,2020-10-10,1979,N,
+370,4,Northside,2022-03-24,1905,Y,moderate
+371,4,Northside,2020-05-04,1908,Y,minor
+372,4,Northside,2019-07-04,1950,N,
+373,5,Southside,2021-07-01,1906,N,
+374,5,Southside,2023-04-19,1905,N,
+375,5,Southside,2020-03-03,1943,Y,minor
+376,5,Southside,2024-04-24,1948,Y,minor
+377,5,Southside,2023-07-11,1973,Y,minor
+378,5,Southside,2020-11-20,1937,N,
+379,5,Southside,2022-06-06,1972,N,
+380,5,Southside,2023-11-16,1998,N,
+381,5,Southside,2019-07-12,2000,N,
+382,5,Southside,2024-09-06,1992,N,
+383,5,Southside,2022-12-07,1898,N,
+384,5,Southside,2022-07-22,1984,N,
+385,5,Southside,2022-07-03,1933,Y,moderate
+386,5,Southside,2024-09-17,2010,N,
+387,5,Southside,2024-09-20,1899,N,
+388,5,Southside,2021-11-22,1986,N,
+389,5,Southside,2021-07-25,1973,Y,moderate
+390,5,Southside,2020-02-09,2007,N,
+391,5,Southside,2021-04-15,1961,N,
+392,5,Southside,2019-01-16,1970,N,
+393,5,Southside,2022-05-11,1905,Y,minor
+394,5,Southside,2022-08-04,2013,N,
+395,5,Southside,2021-02-01,1952,Y,moderate
+396,5,Southside,2023-09-06,1916,N,
+397,5,Southside,2020-07-21,1966,N,
+398,5,Southside,2023-01-24,1979,N,
+399,5,Southside,2024-07-01,2008,N,
+400,5,Southside,2019-02-19,1930,N,
+401,5,Southside,2022-06-07,2014,N,
+402,5,Southside,2023-10-13,1957,N,
+403,5,Southside,2021-11-23,1909,Y,moderate
+404,5,Southside,2020-06-04,1985,N,
+405,5,Southside,2023-07-14,1918,N,
+406,5,Southside,2023-11-06,1944,Y,moderate
+407,5,Southside,2021-01-28,1931,Y,moderate
+408,5,Southside,2023-07-18,2011,N,
+409,5,Southside,2020-08-16,1947,N,
+410,5,Southside,2020-01-09,1898,N,
+411,5,Southside,2023-08-18,1916,N,
+412,5,Southside,2019-09-27,1909,Y,severe
+413,5,Southside,2024-02-24,1951,N,
+414,5,Southside,2019-05-12,1933,N,
+415,5,Southside,2024-12-19,1910,N,
+416,5,Southside,2020-03-26,1973,N,
+417,5,Southside,2023-09-09,1983,N,
+418,5,Southside,2023-10-09,1936,N,
+419,5,Southside,2021-07-02,1986,N,
+420,5,Southside,2020-03-08,1988,N,
+421,5,Southside,2023-08-05,1926,N,
+422,5,Southside,2023-02-13,1975,Y,moderate
+423,5,Southside,2024-10-01,1942,N,
+424,6,Westcott,2023-02-26,1953,N,
+425,6,Westcott,2021-06-27,1949,N,
+426,6,Westcott,2019-11-25,1968,Y,moderate
+427,6,Westcott,2020-02-28,1975,N,
+428,6,Westcott,2024-12-05,1895,N,
+429,6,Westcott,2020-11-21,1930,Y,minor
+430,6,Westcott,2024-11-03,1975,Y,minor
+431,6,Westcott,2024-04-17,1922,N,
+432,6,Westcott,2020-07-23,1896,N,
+433,6,Westcott,2021-06-12,1924,Y,minor
+434,6,Westcott,2023-02-17,1912,N,
+435,6,Westcott,2020-06-24,1978,N,
+436,6,Westcott,2020-08-28,1914,N,
+437,6,Westcott,2021-06-14,1907,Y,moderate
+438,6,Westcott,2023-02-08,1995,N,
+439,6,Westcott,2020-11-10,1972,Y,minor
+440,6,Westcott,2022-04-16,1960,Y,moderate
+441,6,Westcott,2021-01-12,1958,N,
+442,6,Westcott,2019-08-25,1967,Y,minor
+443,6,Westcott,2021-07-17,1903,Y,severe
+444,6,Westcott,2024-07-03,1959,N,
+445,6,Westcott,2020-04-26,1973,Y,minor
+446,6,Westcott,2024-11-22,1945,N,
+447,6,Westcott,2019-01-08,1950,N,
+448,6,Westcott,2021-10-02,1987,N,
+449,6,Westcott,2024-02-01,1979,N,
+450,6,Westcott,2020-12-09,1896,Y,moderate
+451,6,Westcott,2022-01-11,1929,N,
+452,6,Westcott,2023-08-15,1903,Y,moderate
+453,6,Westcott,2019-03-09,1958,N,
+454,6,Westcott,2019-09-01,1987,N,
+455,6,Westcott,2022-08-12,1980,N,
+456,6,Westcott,2024-01-18,1991,N,
+457,6,Westcott,2019-06-09,1948,Y,severe
+458,6,Westcott,2022-09-02,1910,Y,minor
+459,6,Westcott,2019-05-11,1954,N,
+460,6,Westcott,2020-12-20,1896,Y,moderate
+461,6,Westcott,2023-04-24,1970,N,
+462,6,Westcott,2024-09-12,1926,Y,minor
+463,6,Westcott,2024-01-25,1980,N,
+464,6,Westcott,2020-08-02,1934,Y,minor
+465,6,Westcott,2021-07-23,1906,Y,moderate
+466,6,Westcott,2022-11-27,1905,N,
+467,6,Westcott,2021-05-09,1967,Y,minor
+468,6,Westcott,2021-12-11,2005,N,
+469,6,Westcott,2020-10-04,1924,Y,moderate
+470,6,Westcott,2020-09-12,1952,N,
+471,6,Westcott,2024-11-10,1954,Y,minor
+472,6,Westcott,2021-12-08,1900,Y,minor
+473,6,Westcott,2022-03-01,1901,N,
+474,6,Westcott,2022-04-04,2015,N,
+475,7,Strathmore,2020-01-27,1988,N,
+476,7,Strathmore,2023-11-03,1946,N,
+477,7,Strathmore,2020-08-26,1904,Y,severe
+478,7,Strathmore,2024-10-14,1937,Y,minor
+479,7,Strathmore,2020-06-07,1898,N,
+480,7,Strathmore,2020-10-20,1952,N,
+481,7,Strathmore,2021-01-03,1958,N,
+482,7,Strathmore,2023-11-26,1948,Y,moderate
+483,7,Strathmore,2023-06-16,2004,N,
+484,7,Strathmore,2022-09-11,2002,N,
+485,7,Strathmore,2022-05-02,1898,N,
+486,7,Strathmore,2024-02-08,1969,N,
+487,7,Strathmore,2020-01-25,1963,N,
+488,7,Strathmore,2020-03-06,1944,N,
+489,7,Strathmore,2023-12-12,1940,N,
+490,7,Strathmore,2021-08-18,1967,N,
+491,7,Strathmore,2019-09-16,1899,Y,minor
+492,7,Strathmore,2021-12-06,1973,N,
+493,7,Strathmore,2023-02-28,1913,N,
+494,7,Strathmore,2023-11-13,1984,N,
+495,7,Strathmore,2024-12-14,1933,N,
+496,8,Tipperary Hill,2021-10-26,1917,N,
+497,8,Tipperary Hill,2021-12-23,1970,N,
+498,8,Tipperary Hill,2023-07-28,1895,N,
+499,8,Tipperary Hill,2024-10-08,1972,N,
+500,8,Tipperary Hill,2024-06-06,1958,Y,minor
+501,8,Tipperary Hill,2024-11-21,1985,N,
+502,8,Tipperary Hill,2021-12-03,2008,Y,minor
+503,8,Tipperary Hill,2022-08-24,1908,N,
+504,8,Tipperary Hill,2023-07-12,2006,N,
+505,8,Tipperary Hill,2020-11-08,1956,N,
+506,8,Tipperary Hill,2021-02-03,1899,N,
+507,8,Tipperary Hill,2023-02-11,1943,Y,severe
+508,8,Tipperary Hill,2020-07-21,2010,N,
+509,8,Tipperary Hill,2024-04-14,1950,Y,minor
+510,8,Tipperary Hill,2019-04-04,1964,N,
+511,8,Tipperary Hill,2022-06-01,1965,N,
+512,8,Tipperary Hill,2019-08-07,1979,N,
+513,8,Tipperary Hill,2019-08-28,1916,N,
+514,8,Tipperary Hill,2024-05-03,1945,N,
+515,8,Tipperary Hill,2019-03-15,1918,N,
+516,8,Tipperary Hill,2024-03-25,1954,Y,moderate
+517,8,Tipperary Hill,2023-07-25,1905,N,
+518,8,Tipperary Hill,2024-07-18,1902,N,
+519,8,Tipperary Hill,2021-04-16,2010,N,
+520,8,Tipperary Hill,2023-10-22,1899,N,
+521,8,Tipperary Hill,2019-04-05,1952,Y,severe
+522,8,Tipperary Hill,2021-10-09,1950,Y,minor
+523,8,Tipperary Hill,2023-09-13,1984,N,
+524,8,Tipperary Hill,2024-01-26,1930,N,
+525,8,Tipperary Hill,2023-03-05,1961,N,
+526,8,Tipperary Hill,2021-02-26,1907,N,
+527,8,Tipperary Hill,2024-05-13,2002,N,
+528,8,Tipperary Hill,2023-07-05,1972,N,
+529,8,Tipperary Hill,2024-04-02,1946,Y,minor
+530,8,Tipperary Hill,2021-05-10,1929,N,
+531,8,Tipperary Hill,2021-04-05,1986,N,
+532,8,Tipperary Hill,2024-06-09,2008,N,
+533,8,Tipperary Hill,2022-07-24,1977,Y,severe
+534,8,Tipperary Hill,2021-03-03,1942,N,
+535,8,Tipperary Hill,2020-01-06,1946,Y,severe
+536,8,Tipperary Hill,2022-04-02,1992,N,
+537,8,Tipperary Hill,2022-08-17,1941,N,
+538,8,Tipperary Hill,2022-08-20,1910,N,
+539,8,Tipperary Hill,2021-03-27,1955,N,
+540,8,Tipperary Hill,2023-03-28,1906,N,
+541,8,Tipperary Hill,2021-11-07,1922,N,
+542,9,Eastwood,2022-11-01,1897,N,
+543,9,Eastwood,2021-01-08,1991,N,
+544,9,Eastwood,2022-05-14,1934,N,
+545,9,Eastwood,2024-08-10,2009,N,
+546,9,Eastwood,2021-09-22,1974,N,
+547,9,Eastwood,2019-02-16,1971,N,
+548,9,Eastwood,2024-05-21,1930,N,
+549,9,Eastwood,2020-09-25,1999,N,
+550,9,Eastwood,2024-11-05,2005,N,
+551,9,Eastwood,2022-07-13,1958,N,
+552,9,Eastwood,2024-04-11,1969,N,
+553,9,Eastwood,2023-11-12,1963,N,
+554,9,Eastwood,2019-03-10,1916,N,
+555,9,Eastwood,2021-03-22,1928,N,
+556,9,Eastwood,2021-05-14,1923,N,
+557,9,Eastwood,2023-11-19,1969,Y,moderate
+558,9,Eastwood,2019-04-17,1984,N,
+559,9,Eastwood,2020-07-02,2004,N,
+560,9,Eastwood,2021-08-05,1920,N,
+561,9,Eastwood,2024-08-11,1991,N,
+562,9,Eastwood,2021-01-15,2000,N,
+563,9,Eastwood,2023-02-05,1916,N,
+564,9,Eastwood,2019-07-01,1949,N,
+565,9,Eastwood,2019-09-07,1942,N,
+566,9,Eastwood,2020-06-10,1975,N,
+567,9,Eastwood,2021-01-10,1959,N,
+568,9,Eastwood,2021-11-05,1961,N,
+569,9,Eastwood,2022-04-06,2011,N,
+570,9,Eastwood,2023-12-01,1923,N,
+571,9,Eastwood,2024-01-13,1910,N,
+572,9,Eastwood,2019-01-22,1963,N,
+573,9,Eastwood,2021-02-18,1897,Y,minor
+574,9,Eastwood,2019-07-22,1914,Y,minor
+575,9,Eastwood,2019-07-27,1929,N,
+576,9,Eastwood,2020-04-20,1974,Y,minor
+577,9,Eastwood,2020-07-10,1961,N,
+578,9,Eastwood,2020-08-11,1958,N,
+579,9,Eastwood,2020-11-16,1906,N,
+580,9,Eastwood,2021-12-04,2012,N,
+581,9,Eastwood,2019-08-02,1953,N,
+582,9,Eastwood,2024-06-26,1982,N,
+583,9,Eastwood,2024-03-22,1909,Y,minor
+584,9,Eastwood,2019-05-24,1940,N,
+585,9,Eastwood,2022-05-27,1938,Y,severe
+586,9,Eastwood,2020-03-04,1956,N,
+587,9,Eastwood,2023-02-14,1902,N,
+588,9,Eastwood,2021-07-25,1967,N,
+589,9,Eastwood,2019-07-15,1911,N,
+590,9,Eastwood,2024-12-28,1978,N,
+591,9,Eastwood,2021-11-28,1968,N,
+592,9,Eastwood,2024-06-22,1974,Y,minor
+593,9,Eastwood,2019-10-02,1914,N,
+594,9,Eastwood,2020-08-28,1915,N,
+595,9,Eastwood,2023-05-02,1957,N,
+596,9,Eastwood,2022-02-15,1977,N,
+597,9,Eastwood,2021-08-15,2008,N,
+598,10,Salt Springs,2023-07-02,1981,N,
+599,10,Salt Springs,2023-11-10,1906,N,
+600,10,Salt Springs,2019-06-12,1978,N,
+601,10,Salt Springs,2022-10-20,2009,N,
+602,10,Salt Springs,2019-11-08,1941,N,
+603,10,Salt Springs,2024-09-12,1976,N,
+604,10,Salt Springs,2022-12-24,1916,N,
+605,10,Salt Springs,2020-04-15,1973,Y,severe
+606,10,Salt Springs,2024-11-27,1908,N,
+607,10,Salt Springs,2022-09-05,1952,N,
+608,10,Salt Springs,2023-10-16,1901,N,
+609,10,Salt Springs,2020-03-24,1991,N,
+610,10,Salt Springs,2022-06-17,1979,N,
+611,10,Salt Springs,2021-05-13,1972,N,
+612,10,Salt Springs,2023-03-14,2008,N,
+613,10,Salt Springs,2024-06-23,1960,N,
+614,10,Salt Springs,2021-10-23,1993,N,
+615,10,Salt Springs,2023-03-17,1911,N,
+616,10,Salt Springs,2023-09-16,1936,N,
+617,10,Salt Springs,2022-09-10,1948,N,
+618,10,Salt Springs,2019-07-05,2013,N,
+619,10,Salt Springs,2020-11-09,1920,Y,severe
+620,11,Lincoln Hill,2023-08-04,1932,Y,minor
+621,11,Lincoln Hill,2023-12-21,2015,N,
+622,11,Lincoln Hill,2024-05-23,1960,N,
+623,11,Lincoln Hill,2023-11-11,1943,N,
+624,11,Lincoln Hill,2020-08-27,1927,Y,severe
+625,11,Lincoln Hill,2023-09-24,2003,N,
+626,11,Lincoln Hill,2020-11-03,1919,N,
+627,11,Lincoln Hill,2021-01-14,2012,N,
+628,11,Lincoln Hill,2020-08-23,1911,Y,minor
+629,11,Lincoln Hill,2024-11-20,1936,N,
+630,11,Lincoln Hill,2023-12-11,1968,N,
+631,11,Lincoln Hill,2023-03-14,1918,N,
+632,11,Lincoln Hill,2021-11-11,1906,N,
+633,11,Lincoln Hill,2024-08-18,1922,N,
+634,11,Lincoln Hill,2020-10-20,1939,N,
+635,11,Lincoln Hill,2021-02-13,2000,N,
+636,11,Lincoln Hill,2023-09-26,1931,Y,moderate
+637,11,Lincoln Hill,2019-06-17,1900,N,
+638,12,Washington Square,2024-04-22,1963,N,
+639,12,Washington Square,2022-12-24,1949,N,
+640,12,Washington Square,2021-08-23,1904,N,
+641,12,Washington Square,2020-10-27,1904,Y,moderate
+642,12,Washington Square,2022-11-13,2006,N,
+643,12,Washington Square,2023-11-24,1944,N,
+644,12,Washington Square,2021-09-04,1969,Y,minor
+645,12,Washington Square,2022-05-25,1999,N,
+646,12,Washington Square,2024-04-05,1979,Y,minor
+647,12,Washington Square,2024-05-22,1964,N,
+648,12,Washington Square,2019-02-02,1896,N,
+649,12,Washington Square,2024-05-07,1945,N,
+650,12,Washington Square,2020-03-06,1939,Y,severe
+651,12,Washington Square,2023-01-28,1927,Y,moderate
+652,12,Washington Square,2023-04-24,1965,Y,minor
+653,12,Washington Square,2021-04-04,1937,N,
+654,12,Washington Square,2021-10-22,1919,N,
+655,12,Washington Square,2020-06-14,1914,N,
+656,12,Washington Square,2021-11-14,1926,N,
+657,12,Washington Square,2022-06-16,1988,N,
+658,12,Washington Square,2019-11-20,1934,N,
+659,13,Near Eastside,2024-04-09,1988,N,
+660,13,Near Eastside,2023-01-28,1984,N,
+661,13,Near Eastside,2023-04-02,1969,N,
+662,13,Near Eastside,2020-06-13,1964,N,
+663,13,Near Eastside,2019-09-17,1998,N,
+664,13,Near Eastside,2020-10-22,1959,Y,severe
+665,13,Near Eastside,2020-10-22,1912,N,
+666,13,Near Eastside,2019-08-08,1956,N,
+667,13,Near Eastside,2022-06-13,1924,Y,severe
+668,13,Near Eastside,2023-02-23,1982,Y,moderate
+669,13,Near Eastside,2020-09-19,1930,N,
+670,13,Near Eastside,2021-02-17,1943,N,
+671,13,Near Eastside,2022-06-16,1923,N,
+672,13,Near Eastside,2020-03-15,1980,N,
+673,13,Near Eastside,2021-03-06,1960,N,
+674,13,Near Eastside,2019-06-24,1910,N,
+675,13,Near Eastside,2022-11-27,1956,N,
+676,13,Near Eastside,2023-09-02,1900,Y,minor
+677,13,Near Eastside,2023-07-20,1916,N,
+678,13,Near Eastside,2022-02-07,1979,N,
+679,13,Near Eastside,2020-07-20,1955,N,
+680,13,Near Eastside,2020-09-09,1991,N,
+681,13,Near Eastside,2022-02-08,1938,N,
+682,13,Near Eastside,2020-11-14,1908,Y,severe
+683,13,Near Eastside,2023-01-26,1917,N,
+684,13,Near Eastside,2019-09-27,1910,Y,severe
+685,13,Near Eastside,2019-06-28,2007,N,
+686,13,Near Eastside,2023-07-12,1949,Y,moderate
+687,13,Near Eastside,2020-05-16,1986,N,
+688,13,Near Eastside,2021-09-14,1985,N,
+689,13,Near Eastside,2024-01-13,1895,N,
+690,13,Near Eastside,2023-07-21,1935,N,
+691,14,Court-Woodlawn,2022-05-22,1963,N,
+692,14,Court-Woodlawn,2023-03-12,1947,N,
+693,14,Court-Woodlawn,2024-12-13,1927,N,
+694,14,Court-Woodlawn,2024-04-15,1979,N,
+695,14,Court-Woodlawn,2021-07-26,1986,N,
+696,14,Court-Woodlawn,2019-11-01,1983,N,
+697,14,Court-Woodlawn,2019-07-03,2010,N,
+698,14,Court-Woodlawn,2024-07-20,1942,Y,minor
+699,14,Court-Woodlawn,2019-08-15,1971,Y,minor
+700,14,Court-Woodlawn,2020-09-10,1979,N,
+701,14,Court-Woodlawn,2024-10-06,1971,N,
+702,14,Court-Woodlawn,2022-02-09,1925,N,
+703,14,Court-Woodlawn,2024-01-24,1945,N,
+704,14,Court-Woodlawn,2021-09-19,1906,N,
+705,14,Court-Woodlawn,2019-07-19,1930,Y,moderate
+706,14,Court-Woodlawn,2021-09-10,1947,N,
+707,14,Court-Woodlawn,2023-09-27,2012,N,
+708,14,Court-Woodlawn,2021-04-25,1951,N,
+709,14,Court-Woodlawn,2019-10-28,2009,N,
+710,14,Court-Woodlawn,2020-11-23,1928,Y,severe
+711,14,Court-Woodlawn,2019-09-18,2006,N,
+712,14,Court-Woodlawn,2021-11-24,1928,N,
+713,14,Court-Woodlawn,2020-10-09,1917,N,
+714,14,Court-Woodlawn,2024-04-08,1992,N,
+715,14,Court-Woodlawn,2020-10-12,1928,Y,minor
+716,14,Court-Woodlawn,2023-11-16,1910,N,
+717,14,Court-Woodlawn,2021-06-20,1964,N,
+718,14,Court-Woodlawn,2022-09-09,1968,N,
+719,14,Court-Woodlawn,2023-09-02,1968,Y,minor
+720,14,Court-Woodlawn,2021-09-15,1917,N,
+721,14,Court-Woodlawn,2021-02-11,1896,N,
+722,15,Sedgwick,2022-04-09,1991,N,
+723,15,Sedgwick,2020-08-14,2001,N,
+724,15,Sedgwick,2023-08-06,1942,N,
+725,15,Sedgwick,2020-12-09,1968,N,
+726,15,Sedgwick,2022-12-05,1943,N,
+727,15,Sedgwick,2024-03-28,1991,N,
+728,15,Sedgwick,2023-09-28,1935,N,
+729,15,Sedgwick,2024-05-16,1907,N,
+730,15,Sedgwick,2021-09-26,1937,N,
+731,15,Sedgwick,2023-04-19,1947,Y,severe
+732,15,Sedgwick,2024-06-11,1963,N,
+733,15,Sedgwick,2024-05-15,1952,N,
+734,15,Sedgwick,2024-06-14,1990,N,
+735,15,Sedgwick,2020-03-11,1946,N,
+736,15,Sedgwick,2024-05-20,1978,N,
+737,15,Sedgwick,2023-12-19,1951,N,
+738,15,Sedgwick,2024-01-05,2006,N,
+739,15,Sedgwick,2020-02-07,1927,N,
+740,15,Sedgwick,2022-01-25,1907,Y,moderate
+741,15,Sedgwick,2020-07-10,1905,Y,minor
+742,15,Sedgwick,2020-09-27,1931,N,
+743,15,Sedgwick,2022-06-28,1979,N,
+744,15,Sedgwick,2023-03-23,1964,N,
+745,15,Sedgwick,2023-10-14,1971,N,
+746,15,Sedgwick,2019-09-08,1963,N,
+747,15,Sedgwick,2023-01-01,1941,N,
+748,15,Sedgwick,2019-08-18,1988,N,
+749,15,Sedgwick,2022-01-25,1957,N,
+750,15,Sedgwick,2020-09-12,1994,N,
+751,15,Sedgwick,2024-12-24,1966,N,
+752,15,Sedgwick,2023-11-08,1943,N,
+753,15,Sedgwick,2024-05-21,1973,N,
+754,15,Sedgwick,2021-03-05,1929,N,
+755,15,Sedgwick,2020-10-16,1953,N,
+756,15,Sedgwick,2021-02-10,1914,Y,minor
+757,15,Sedgwick,2022-03-01,1951,N,
+758,15,Sedgwick,2024-06-15,1948,N,
+759,15,Sedgwick,2021-03-02,2001,N,
+760,15,Sedgwick,2022-05-27,1904,N,
+761,15,Sedgwick,2022-12-08,1987,N,
+762,15,Sedgwick,2024-04-15,1951,N,
+763,15,Sedgwick,2021-07-22,1961,N,
+764,15,Sedgwick,2023-01-24,1990,N,
+765,15,Sedgwick,2024-06-02,1927,N,
+766,15,Sedgwick,2021-01-06,1909,N,
+767,15,Sedgwick,2024-01-19,1945,N,
+768,15,Sedgwick,2022-04-06,1971,N,
+769,15,Sedgwick,2019-11-02,1974,N,
+770,15,Sedgwick,2020-03-16,1914,N,
+771,15,Sedgwick,2020-08-24,1966,N,
+772,15,Sedgwick,2024-01-16,1943,N,
+773,15,Sedgwick,2023-10-06,1932,N,
+774,15,Sedgwick,2019-09-06,1954,N,
+775,15,Sedgwick,2019-06-15,1952,N,
+776,16,Meadowbrook,2023-06-25,1918,N,
+777,16,Meadowbrook,2023-07-07,1903,N,
+778,16,Meadowbrook,2021-07-21,1965,N,
+779,16,Meadowbrook,2019-03-06,1961,N,
+780,16,Meadowbrook,2022-11-27,1957,N,
+781,16,Meadowbrook,2020-01-12,1962,N,
+782,16,Meadowbrook,2024-02-15,1904,Y,moderate
+783,16,Meadowbrook,2024-06-26,1966,N,
+784,16,Meadowbrook,2021-02-27,1973,N,
+785,16,Meadowbrook,2023-12-08,1922,N,
+786,16,Meadowbrook,2023-11-06,1919,N,
+787,16,Meadowbrook,2024-10-12,1948,N,
+788,16,Meadowbrook,2022-03-18,1949,N,
+789,16,Meadowbrook,2021-10-15,1979,N,
+790,16,Meadowbrook,2021-06-28,2015,N,
+791,16,Meadowbrook,2023-10-08,1976,N,
+792,16,Meadowbrook,2022-05-12,1943,N,
+793,16,Meadowbrook,2020-01-17,1945,Y,minor
+794,16,Meadowbrook,2021-04-28,1999,Y,severe
+795,16,Meadowbrook,2020-10-19,1930,N,
+796,16,Meadowbrook,2020-06-19,1953,N,
+797,16,Meadowbrook,2024-12-03,1933,Y,severe
+798,16,Meadowbrook,2023-12-23,1956,N,
+799,16,Meadowbrook,2024-05-02,1986,N,
+800,16,Meadowbrook,2021-01-25,2004,N,
+801,16,Meadowbrook,2024-04-24,1950,N,
+802,16,Meadowbrook,2019-11-13,1980,N,
+803,16,Meadowbrook,2024-06-17,1900,N,
+804,16,Meadowbrook,2023-08-25,1901,N,
+805,16,Meadowbrook,2020-07-05,1906,N,
+806,16,Meadowbrook,2019-07-09,1955,N,
+807,16,Meadowbrook,2023-03-16,1950,N,
+808,16,Meadowbrook,2023-10-24,1945,N,
+809,16,Meadowbrook,2019-11-19,1904,N,
+810,16,Meadowbrook,2023-06-12,1947,N,
+811,16,Meadowbrook,2020-08-20,1934,N,
+812,16,Meadowbrook,2019-12-28,1924,N,
+813,16,Meadowbrook,2021-03-28,1901,N,
+814,16,Meadowbrook,2024-06-07,1909,N,
+815,16,Meadowbrook,2023-09-16,1921,N,
+816,16,Meadowbrook,2024-07-19,1913,N,
+817,16,Meadowbrook,2021-12-20,1927,N,
+818,16,Meadowbrook,2024-02-13,1978,N,
+819,16,Meadowbrook,2021-02-01,1979,N,
+820,16,Meadowbrook,2024-07-17,2004,N,
+821,16,Meadowbrook,2020-02-06,1935,N,
+822,16,Meadowbrook,2023-01-08,1953,N,
+823,16,Meadowbrook,2021-06-22,1957,N,
+824,16,Meadowbrook,2019-09-09,1933,N,
+825,16,Meadowbrook,2021-01-18,1944,N,
+826,16,Meadowbrook,2022-02-24,1938,N,
+827,16,Meadowbrook,2023-07-08,1973,N,
+828,16,Meadowbrook,2020-09-05,1934,N,
+829,16,Meadowbrook,2024-03-10,1969,N,
+830,16,Meadowbrook,2023-03-21,1962,N,
+831,17,Outer Comstock,2020-03-11,1966,N,
+832,17,Outer Comstock,2022-07-10,1935,N,
+833,17,Outer Comstock,2020-04-04,1976,N,
+834,17,Outer Comstock,2023-10-08,1973,N,
+835,17,Outer Comstock,2023-08-05,1898,N,
+836,17,Outer Comstock,2022-06-06,2010,N,
+837,17,Outer Comstock,2019-07-25,1912,N,
+838,17,Outer Comstock,2020-11-07,2006,N,
+839,17,Outer Comstock,2022-06-28,1951,N,
+840,17,Outer Comstock,2024-01-20,2007,N,
+841,17,Outer Comstock,2023-12-19,2000,N,
+842,17,Outer Comstock,2022-09-04,1977,N,
+843,17,Outer Comstock,2024-09-13,1900,N,
+844,17,Outer Comstock,2021-01-07,1944,N,
+845,17,Outer Comstock,2021-03-14,1933,N,
+846,17,Outer Comstock,2024-08-27,1901,N,
+847,17,Outer Comstock,2020-12-18,1959,Y,severe
+848,17,Outer Comstock,2020-10-23,1936,N,
+849,17,Outer Comstock,2024-12-21,1985,N,
+850,17,Outer Comstock,2024-12-15,1987,N,
+851,17,Outer Comstock,2020-09-20,1962,N,
+852,17,Outer Comstock,2020-11-28,1943,Y,minor
+853,17,Outer Comstock,2021-07-10,1913,N,
+854,17,Outer Comstock,2019-03-07,1952,N,
+855,17,Outer Comstock,2022-01-20,1927,Y,moderate
+856,18,North Valley,2019-07-15,1979,N,
+857,18,North Valley,2023-10-21,1895,N,
+858,18,North Valley,2024-03-02,1993,N,
+859,18,North Valley,2021-10-10,1913,N,
+860,18,North Valley,2024-03-06,1983,N,
+861,18,North Valley,2023-10-19,1979,N,
+862,18,North Valley,2021-01-03,1953,N,
+863,18,North Valley,2021-09-03,1943,N,
+864,18,North Valley,2023-09-14,1910,N,
+865,18,North Valley,2023-12-21,1921,N,
+866,18,North Valley,2024-10-26,2010,N,
+867,18,North Valley,2021-10-20,1972,N,
+868,18,North Valley,2022-11-16,2011,N,
+869,18,North Valley,2019-04-01,1994,N,
+870,18,North Valley,2023-04-26,1975,N,
+871,18,North Valley,2024-06-18,2006,N,
+872,18,North Valley,2021-02-10,1976,N,
+873,18,North Valley,2022-06-11,1936,N,
+874,18,North Valley,2021-04-11,1973,N,
+875,18,North Valley,2020-01-21,2010,N,
+876,18,North Valley,2022-06-15,1975,N,
+877,18,North Valley,2024-05-19,1983,N,
+878,18,North Valley,2021-11-11,1966,N,
+879,18,North Valley,2023-07-21,1914,N,
+880,18,North Valley,2021-02-28,2004,N,
+881,18,North Valley,2020-02-16,1935,N,
+882,18,North Valley,2019-02-12,1933,N,
+883,18,North Valley,2020-08-17,1906,N,
+884,18,North Valley,2019-06-05,1956,N,
+885,18,North Valley,2024-03-07,2013,N,
+886,19,University Hill,2023-01-22,1961,N,
+887,19,University Hill,2023-01-04,2001,N,
+888,19,University Hill,2020-04-11,1934,Y,moderate
+889,19,University Hill,2021-11-04,1930,N,
+890,19,University Hill,2023-02-07,1930,Y,moderate
+891,19,University Hill,2020-05-19,1935,N,
+892,19,University Hill,2020-08-02,1934,N,
+893,19,University Hill,2020-07-13,1901,N,
+894,19,University Hill,2021-08-20,1970,N,
+895,19,University Hill,2022-09-03,1920,N,
+896,19,University Hill,2022-08-04,1906,N,
+897,19,University Hill,2020-04-08,1977,N,
+898,19,University Hill,2024-07-06,1996,N,
+899,19,University Hill,2022-06-15,2001,N,
+900,19,University Hill,2021-03-10,1955,N,
+901,19,University Hill,2019-12-26,1911,N,
+902,19,University Hill,2022-05-18,1978,N,
+903,20,Valley,2019-08-13,1925,N,
+904,20,Valley,2021-10-26,1970,N,
+905,20,Valley,2023-12-23,1925,N,
+906,20,Valley,2023-08-11,1987,N,
+907,20,Valley,2019-02-20,1951,N,
+908,20,Valley,2024-08-21,1971,N,
+909,20,Valley,2019-11-26,1922,N,
+910,20,Valley,2022-09-10,1979,N,
+911,20,Valley,2023-06-10,1952,N,
+912,20,Valley,2021-07-23,1999,N,
+913,20,Valley,2020-09-13,1980,N,
+914,20,Valley,2019-09-02,1983,N,
+915,20,Valley,2022-01-08,1940,N,
+916,20,Valley,2022-07-13,1945,N,
+917,20,Valley,2023-03-07,1979,N,
+918,20,Valley,2020-11-05,1941,N,
+919,20,Valley,2019-07-05,1977,Y,moderate
+920,20,Valley,2022-12-20,1948,N,
+921,20,Valley,2021-08-13,1953,N,
+922,20,Valley,2024-12-08,1949,N,
+923,20,Valley,2023-01-02,1947,N,
+924,20,Valley,2020-12-03,1942,N,
+925,20,Valley,2023-05-15,1962,N,
+926,20,Valley,2024-11-03,1973,Y,moderate
+927,20,Valley,2019-06-18,1969,N,
+928,20,Valley,2021-06-14,1960,N,
+929,20,Valley,2023-01-23,1998,N,
+930,20,Valley,2023-10-06,1967,N,
+931,20,Valley,2019-05-16,1932,N,
+932,20,Valley,2021-03-20,1904,N,
+933,20,Valley,2020-10-24,1927,Y,minor
+934,20,Valley,2022-12-08,1942,N,
+935,20,Valley,2023-02-05,1962,N,
+936,20,Valley,2022-07-25,1989,N,
+937,20,Valley,2021-10-24,1951,N,
+938,20,Valley,2022-03-15,1928,N,
+939,20,Valley,2022-09-08,1955,N,
+940,20,Valley,2021-07-01,1944,N,
+941,20,Valley,2024-06-17,2008,N,
+942,20,Valley,2022-11-12,1986,N,
