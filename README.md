@@ -6,6 +6,8 @@
 > plain-English neighborhood briefs that are validated against the
 > underlying data.
 
+**Live demo:** https://syracuse-lead-risk-analyzer.streamlit.app/
+
 Built for **Research Task 9 — Syracuse Open Data Civic Project**, an
 end-to-end project demonstrating the full data-science workflow taught
 in the preceding curriculum: stakeholder-driven scoping, exploratory
@@ -146,15 +148,6 @@ production path explicit.
   with public-health subject-matter experts before any policy use.
 - **Sample data, not city data.** As above — the values are synthetic.
   See `METHODOLOGY.md` for the production swap.
-
----
-
-## Contact
-
-Neha Shirodkar — `nehashirodkar98@gmail.com`  
-GitHub: [@nehashirodkar](https://github.com/nehashirodkar)
-
-Issues and pull requests welcome.
 
 ---
 
